@@ -1,0 +1,12 @@
+# Exclude everything except the files we want to publish
+*
+!.gitignore
+!README.md
+!docs/
+!firmware/
+!hardware/
+
+# Include all files in these directories
+!docs/**
+!firmware/**
+!hardware/**
