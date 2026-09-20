@@ -196,23 +196,33 @@ The system was validated in a 72-hour continuous operation test:
 
 ## Visual Evidence
 
-### System Photos
+### System Architecture
 
-*Photos of the physical prototype are available in the `docs/images/` directory:*
+![Hardware Block Diagram](docs/diagrams/hardware-block-diagram.png)
 
-- **`system-complete.png`** - Full system assembly with all components connected
-- **`sensor-node-detail.png`** - Close-up of Arduino Mega with sensors and wiring
-- **`lcd-keypad-interface.png`** - LCD display showing real-time data and keypad for configuration
-- **`rain-level-demo.png`** - Conceptual rain level measurement setup with HC-SR04
-- **`raspberry-pi-broker.png`** - Raspberry Pi running Mosquitto MQTT broker
+*System block diagram showing the two-tier architecture: Arduino Mega sensor node and Raspberry Pi processing node connected via MQTT.*
 
-*If photos are not available, this section should state: "Photographic documentation of the prototype is not available in this repository. The published article (see References) contains figures of the system."*
+### Physical Prototype
+
+![Complete System Assembly](docs/images/system-complete.png)
+
+*Full system assembly with all components connected: Arduino Mega with sensors, LCD display, keypad, ESP-01 WiFi module, and LED indicators.*
+
+### Additional Photos
+
+More photos of the prototype are available in the [`docs/images/`](docs/images/) directory:
+
+- [`sensor-node-detail.png`](docs/images/sensor-node-detail.png) - Close-up of Arduino Mega with sensors and wiring
+- [`lcd-keypad-interface.png`](docs/images/lcd-keypad-interface.png) - LCD display showing real-time data and keypad for configuration
+- [`rain-level-demo.png`](docs/images/rain-level-demo.png) - Conceptual rain level measurement setup with HC-SR04
+- [`raspberry-pi-broker.png`](docs/images/raspberry-pi-broker.png) - Raspberry Pi running Mosquitto MQTT broker
 
 ### Architecture Diagrams
 
-- **`docs/diagrams/hardware-block-diagram.png`** - System block diagram (extracted from thesis)
-- **`docs/diagrams/mqtt-topic-hierarchy.png`** - MQTT topic structure
-- **`docs/diagrams/wiring-schematic.vsdx`** - Visio schematic (editable)
+Additional diagrams are available in the [`docs/diagrams/`](docs/diagrams/) directory:
+
+- [`firmware-flowchart.png`](docs/diagrams/firmware-flowchart.png) - Firmware execution flow
+- [`wiring-schematic.png`](docs/diagrams/wiring-schematic.png) - Wiring schematic diagram
 
 ---
 
