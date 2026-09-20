@@ -396,7 +396,7 @@ This project uses the following third-party libraries, each under its own licens
 
 ## Acknowledgments
 
-This work was developed as part of the undergraduate program in Automatic Engineering at CUJAE. The author thanks the faculty of the Department of Automatics for their guidance and support throughout the research process.
+This work was developed as part of the undergraduate program in Automatic Engineering at CUJAE.
 
 ---
 
