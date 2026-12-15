@@ -16,7 +16,7 @@
 
 ## Project Context
 
-This project was developed as an undergraduate thesis in Automatic Engineering at Universidad Tecnológica de La Habana José Antonio Echeverría (CUJAE), defended in 2022. The work addresses the need for accessible environmental information systems in smart cities, particularly in the Cuban context where open-source solutions provide a viable path for technological development under resource constraints.
+This project was developed as an undergraduate thesis in Automation Engineering at Universidad Tecnológica de La Habana José Antonio Echeverría (CUJAE), defended in 2022. The work addresses the need for accessible environmental information systems in smart cities, particularly in the Cuban context where open-source solutions provide a viable path for technological development under resource constraints.
 
 **Problem addressed:** Citizens lack accessible, real-time environmental information about their immediate surroundings. Commercial weather stations are expensive and proprietary, limiting deployment in educational and community settings.
 
@@ -331,15 +331,18 @@ Press the key, enter the value using numeric keys, then press **\*** to confirm 
 
 ---
 
-## Relevance to Current Work
+## Looking back
 
-This project is the earliest documented work in Alejandro Cabrera Sarmiento's research line on distributed environmental sensing. As thesis advisor and co-author of the published paper, Cabrera Sarmiento directed the system architecture, sensor selection, and MQTT communication design. The design decisions, constraints, and lessons learned from this 2022 prototype directly inform his current work on low-power environmental sensors with custom PCB designs.
+This was my first complete system, built in 2022 under Cuba's constraints on parts and cost. The thesis was supervised by Alejandro Cabrera Sarmiento, co-author of the published paper.
 
-The continuity is explicit:
-- **2022 (this project):** Arduino Mega + discrete sensors, MQTT communication, educational prototype
-- **2024-2025 (current work):** Custom PCB design, low-power microcontrollers (ARM Cortex-M), optimized sensor interfaces, production-ready firmware
+What I would do differently today:
+- One microcontroller with Wi-Fi (an ESP32) instead of an Arduino Mega plus an ESP-01.
+- Integrated, calibrated sensors, checked against a reference instrument before quoting any reading.
+- Battery operation designed in from the start, not added later.
 
-This repository is preserved as historical documentation of the foundational work, not as a current production system. The code, while functional, reflects 2022 constraints and knowledge. Modern implementations would use different architectures (e.g., ESP32 instead of Arduino Mega + ESP-01, integrated sensor modules, RTOS for timing-critical operations).
+[barnowl](https://github.com/techmiguel/barnowl) is that second attempt: a battery-powered environmental station on an ESP32, with host tests for its decision logic.
+
+This repository is kept as documentation of the original prototype, not as a production system.
 
 ---
 
@@ -406,7 +409,7 @@ This project uses the following third-party libraries, each under its own licens
 
 ## Acknowledgments
 
-This work was developed as part of the undergraduate program in Automatic Engineering at CUJAE.
+This work was developed as part of the undergraduate program in Automation Engineering at CUJAE.
 
 ---
 
