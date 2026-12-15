@@ -357,7 +357,7 @@ González Muñoz, M. Á., & Cabrera Sarmiento, A. J. (2022). Diseño e implement
 
 The firmware, schematics, and documentation specific to this repository are released under the **MIT License**, unless otherwise noted.
 
-**Copyright (c) 2022 Miguel Ángel González Muñoz**
+**Copyright (c) 2022 Miguel Angel González Muñoz**
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 
@@ -394,7 +394,7 @@ This project uses the following third-party libraries, each under its own licens
 
 ## Contact
 
-**Thesis Author:** Miguel Ángel González Muñoz  
+**Thesis Author:** Miguel Angel González Muñoz  
 **Email:** techmigue@gmail.com  
 
 **Thesis Advisor / Research PI:** Dr. C. Alejandro José Cabrera Sarmiento  
